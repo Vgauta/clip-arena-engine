@@ -1,0 +1,285 @@
+{
+  "campaign": "kreekcraft_gta6",
+  "source": {
+    "id": "NVNmco4DknM",
+    "title": "GTA 6 JUPITER INCIDENT (PART 2)",
+    "tab": "streams",
+    "url": "https://www.youtube.com/watch?v=NVNmco4DknM",
+    "channel": "Kreek",
+    "channel_url": "https://www.youtube.com/channel/UCv0xclBIBkDTPoGhwEF2AZA",
+    "duration": 3736,
+    "upload_date": "20261130",
+    "live_status": "was_live",
+    "availability": "public",
+    "view_count": 64880,
+    "width": 2560,
+    "height": 1440
+  },
+  "scanned_at": "2026-12-01T03:51:37+00:00",
+  "signals_used": {
+    "captions": true,
+    "chat_replay": false,
+    "audio": true,
+    "visual_analysis": false
+  },
+  "weights": {
+    "audio": 0.55,
+    "words": 0.45,
+    "cutscene": -0.15
+  },
+  "candidates": [
+    {
+      "peak": 3615,
+      "start": 3594.4,
+      "end": 3616,
+      "score": 5.043,
+      "transcript": "Any second. Okay, I got his Discord. All right, bet. All right, and now for the $100 PSN gift card, we have Bradley, bro, are you here? Bradley, bro, man, Tik Tok's just winning like",
+      "context_before": "You have won a here. Let me get the chat on screen. You have won a $50 PSN gift card. I'm waiting for him to respond, chat. Waiting for him to respond. Any second.",
+      "chat_sample": [],
+      "chat_messages": 0,
+      "signals_at_peak": {
+        "chat": 0.0,
+        "chat_laugh": 0.0,
+        "audio": 3.64,
+        "words": 5.2,
+        "cutscene": 0.0
+      },
+      "rank": 1,
+      "candidate_id": "NVNmco4DknM_3594",
+      "timestamp_url": "https://www.youtube.com/watch?v=NVNmco4DknM&t=3594s",
+      "label": "0:59:54-1:00:16"
+    },
+    {
+      "peak": 1734,
+      "start": 1715.84,
+      "end": 1744.76,
+      "score": 4.175,
+      "transcript": "the code is 2975. 2975. A pistol. Wait, wait, wait, wait, wait, wait, wait, wait. No, no, no. That's a good one. Wait, wait, wait, wait, wait, wait, wait. Give me that. Okay. Wait. What is this photo?",
+      "context_before": "a cigar. Buddy, we got to stay focused. This >> is definitely a Cuban. >> We got to stay focused right now. Okay, they said",
+      "chat_sample": [],
+      "chat_messages": 0,
+      "signals_at_peak": {
+        "chat": 0.0,
+        "chat_laugh": 0.0,
+        "audio": 5.64,
+        "words": 6.0,
+        "cutscene": 0.0
+      },
+      "rank": 2,
+      "candidate_id": "NVNmco4DknM_1715",
+      "timestamp_url": "https://www.youtube.com/watch?v=NVNmco4DknM&t=1715s",
+      "label": "0:28:35-0:29:04"
+    },
+    {
+      "peak": 3538,
+      "start": 3518.08,
+      "end": 3547.28,
+      "score": 3.356,
+      "transcript": "do the next one. So, this one is going to be for a $50 PlayStation gift card. All right, you bet. Here we go. Five, four, three, two, one. Not error. Not error on Tik Tok. What's your uh what's your Discord or your PlayStation? Either one. This is a $50 PlayStation gift card here.",
+      "context_before": "Can you Can you G1S2? Oh, is that your PlayStation? Okay, bet. That works. He gave me his PlayStation name. All right, bet. Fantastic. I'll just write that down. All right, great. Great. Okay, let's",
+      "chat_sample": [],
+      "chat_messages": 0,
+      "signals_at_peak": {
+        "chat": 0.0,
+        "chat_laugh": 0.0,
+        "audio": 2.51,
+        "words": 6.0,
+        "cutscene": 0.0
+      },
+      "rank": 3,
+      "candidate_id": "NVNmco4DknM_3518",
+      "timestamp_url": "https://www.youtube.com/watch?v=NVNmco4DknM&t=3518s",
+      "label": "0:58:38-0:59:07"
+    },
+    {
+      "peak": 3475,
+      "start": 3456.64,
+      "end": 3485.84,
+      "score": 3.088,
+      "transcript": "winner is going to be the rested box full of Kit Kats. Here we go. Three, two, one. And the winner is G1S2. So, I got your You're on Tik Tok. I already got your Tik Tok right here. I should be able to pull up your your Tik Tok. Let me make sure I got it. And",
+      "context_before": "together [music] to make this amazing campaign. And I hope everybody gets to enjoy it. >> [music] >> Bet. >> Okay. Well, W Kit Kat >> break. Have a Kit Kat. >> W. All right, chat. Well, thank you, Kit Kat. Let's draw our winners. So, first",
+      "chat_sample": [],
+      "chat_messages": 0,
+      "signals_at_peak": {
+        "chat": 0.0,
+        "chat_laugh": 0.0,
+        "audio": 1.63,
+        "words": 3.47,
+        "cutscene": 0.0
+      },
+      "rank": 4,
+      "candidate_id": "NVNmco4DknM_3456",
+      "timestamp_url": "https://www.youtube.com/watch?v=NVNmco4DknM&t=3456s",
+      "label": "0:57:36-0:58:05"
+    },
+    {
+      "peak": 680,
+      "start": 660.96,
+      "end": 687.64,
+      "score": 3.007,
+      "transcript": "bunker. Oh my god, bro. the boat house over here. Bro, I just looked to my right and I just see keys. You would think You would think they'd get tired of spamming the keys, but I don't think so. Yo, Danielle, thank you. I appreciate it.",
+      "context_before": "I did it, y'all. I did it. And we GOT A GUN. I [screaming] GOT A GUN. Now we can finish looking for this freaking",
+      "chat_sample": [],
+      "chat_messages": 0,
+      "signals_at_peak": {
+        "chat": 0.0,
+        "chat_laugh": 0.0,
+        "audio": 1.81,
+        "words": 6.0,
+        "cutscene": 0.0
+      },
+      "rank": 5,
+      "candidate_id": "NVNmco4DknM_660",
+      "timestamp_url": "https://www.youtube.com/watch?v=NVNmco4DknM&t=660s",
+      "label": "0:11:00-0:11:27"
+    },
+    {
+      "peak": 2865,
+      "start": 2845.04,
+      "end": 2874.64,
+      "score": 2.686,
+      "transcript": "three, a $50 PlayStation gift card. So, if you want to enter the giveaway, if you want to enter the giveaway, all you got to do is type KitKat into the chat or exclamation mark KitKat. Okay? And if you're watching on YouTube, make sure you're subscribed so you can type in the chat. If you're watching on uh Tik Tok, [music] Twitch, Kick, Twitter, whatever, doesn't matter. Make sure you're followed. Type Kit Kat into the",
+      "context_before": "they have a video they want me to watch while we do the giveaway. Here it is. So, once again, we're giving away three things. Number one, uh, rested creator box. I'm pretty sure it's a box of Kit Kats. Number two, a $100 PlayStation gift card. And number",
+      "chat_sample": [],
+      "chat_messages": 0,
+      "signals_at_peak": {
+        "chat": 0.0,
+        "chat_laugh": 0.0,
+        "audio": 0.21,
+        "words": 6.0,
+        "cutscene": 0.0
+      },
+      "rank": 6,
+      "candidate_id": "NVNmco4DknM_2845",
+      "timestamp_url": "https://www.youtube.com/watch?v=NVNmco4DknM&t=2845s",
+      "label": "0:47:25-0:47:54"
+    },
+    {
+      "peak": 1225,
+      "start": 1208.08,
+      "end": 1236.52,
+      "score": 2.665,
+      "transcript": "He's right here. Okay. All right. Well, let's do it, baby. Let's do it. Let's go. Let's go. Okay. So, apparently there's a dude right here. I see him. I literally see him. I literally see him sitting there.",
+      "context_before": "You have to talk to someone named Jose Bermudez, a man sitting in front of the Joe Russo monument in downtown Vice City. So, we got to talk to who?",
+      "chat_sample": [],
+      "chat_messages": 0,
+      "signals_at_peak": {
+        "chat": 0.0,
+        "chat_laugh": 0.0,
+        "audio": 2.86,
+        "words": 3.47,
+        "cutscene": 0.0
+      },
+      "rank": 7,
+      "candidate_id": "NVNmco4DknM_1208",
+      "timestamp_url": "https://www.youtube.com/watch?v=NVNmco4DknM&t=1208s",
+      "label": "0:20:08-0:20:36"
+    },
+    {
+      "peak": 1598,
+      "start": 1577.68,
+      "end": 1607.84,
+      "score": 2.5,
+      "transcript": "and I met that bachelorette party and I got all kinds of fun. >> CHAD, THEY'RE TRYING TO STOP US. WHAT TATTOO WAS THAT AGAIN? >> We got to go to the bunker. We got to go to the bunker. We got to go to the bunker. We got to go to the bunker. Oh, shoot. Oh, shoot. Where's it at? Where's it at? Where's it at? Uh uh. Uh. Here. Here. Here. Here. Here. Here. Here. Here. Go go go go go go go go go. 0 one 7. No,",
+      "context_before": "entered the first, but not the last, great war of this troubled century. >> Oh, shoot. The cops. They're on to me. They're on to me. >> Sorry. Lost each other for a sec. >> Hey, buddy. I was just thinking, you remember that time we went out to the Rusty",
+      "chat_sample": [],
+      "chat_messages": 0,
+      "signals_at_peak": {
+        "chat": 0.0,
+        "chat_laugh": 0.0,
+        "audio": 1.94,
+        "words": 6.0,
+        "cutscene": 0.0
+      },
+      "rank": 8,
+      "candidate_id": "NVNmco4DknM_1577",
+      "timestamp_url": "https://www.youtube.com/watch?v=NVNmco4DknM&t=1577s",
+      "label": "0:26:17-0:26:47"
+    },
+    {
+      "peak": 1109,
+      "start": 1090.64,
+      "end": 1119.96,
+      "score": 2.376,
+      "transcript": "It is dark, bro. Where's my helicopter? My helicopter is still here. My helicopter is still here. Where' my boat go, though? Okay, let's get the boat. Let's go back to the helicopter. Let's go back to the other secret bunker. Wait, what is that? Another helicopter. It's an army helicopter. What the heck?",
+      "context_before": "there is another secret bunker and it is on the right side of the map over here. Let's go investigate it.",
+      "chat_sample": [],
+      "chat_messages": 0,
+      "signals_at_peak": {
+        "chat": 0.0,
+        "chat_laugh": 0.0,
+        "audio": -0.14,
+        "words": 5.2,
+        "cutscene": 0.0
+      },
+      "rank": 9,
+      "candidate_id": "NVNmco4DknM_1090",
+      "timestamp_url": "https://www.youtube.com/watch?v=NVNmco4DknM&t=1090s",
+      "label": "0:18:10-0:18:39"
+    },
+    {
+      "peak": 749,
+      "start": 728.24,
+      "end": 756.6,
+      "score": 2.368,
+      "transcript": "Nobody be on his team. Nobody be on his team. I just got $30,000 from that. Oh my god. Okay, now we can finish looking for this this freaking bunker. We We escaped the government's trap. We got to go this way. Is there a helicopter? >> If your brother died, how come you've never told anyone? Uh,",
+      "context_before": "sincerely sorry. Not sorry. Rolling on the floor. Laughing emoji. Rolling on the floor. Laughing emoji. Rolling on the floor. Laughing emoji. Rolling on the floor. Laughing emoji. Keys are superior. Informing a team called the ops. Reply if you are with me.",
+      "chat_sample": [],
+      "chat_messages": 0,
+      "signals_at_peak": {
+        "chat": 0.0,
+        "chat_laugh": 0.0,
+        "audio": 0.34,
+        "words": 6.0,
+        "cutscene": 0.95
+      },
+      "rank": 10,
+      "candidate_id": "NVNmco4DknM_728",
+      "timestamp_url": "https://www.youtube.com/watch?v=NVNmco4DknM&t=728s",
+      "label": "0:12:08-0:12:36"
+    },
+    {
+      "peak": 810,
+      "start": 791.52,
+      "end": 822.32,
+      "score": 2.359,
+      "transcript": "So, there's some cliffs right there. Okay. If y'all see a bunker, spam one. If y'all see a bunker, spam one. Why is there like green and red lights? What does that mean? What does that mean? What's What do I like for breakfast? Sounds like something a government agent would ask me. What",
+      "context_before": "My bad. My bad. My bad. My bad. My bad. All right. They said the bunker's on the right island. The bunker is on the right island. They said you'll see a bunch of cliffs. Okay.",
+      "chat_sample": [],
+      "chat_messages": 0,
+      "signals_at_peak": {
+        "chat": 0.0,
+        "chat_laugh": 0.0,
+        "audio": -0.85,
+        "words": 5.2,
+        "cutscene": 0.0
+      },
+      "rank": 11,
+      "candidate_id": "NVNmco4DknM_791",
+      "timestamp_url": "https://www.youtube.com/watch?v=NVNmco4DknM&t=791s",
+      "label": "0:13:11-0:13:42"
+    },
+    {
+      "peak": 1365,
+      "start": 1346.48,
+      "end": 1373.48,
+      "score": 2.18,
+      "transcript": "building. Q flags. Come see the truth. Okay. Is that it? So, we got to go to his apartment. Wait, where's his apartment? >> Is that your twin brother? >> My apartment. [panting] Find the truth.",
+      "context_before": "I ran. I ran. I ran. I ran. Every day I think they'll come for me and then it will be my turn. >> Uh-huh. >> Bang. It was my job. [groaning] Damn it. I have proof. In my apartment. Lil Northwest 4th Avenue. Salmon colored",
+      "chat_sample": [],
+      "chat_messages": 0,
+      "signals_at_peak": {
+        "chat": 0.0,
+        "chat_laugh": 0.0,
+        "audio": 1.75,
+        "words": 5.2,
+        "cutscene": 2.86
+      },
+      "rank": 12,
+      "candidate_id": "NVNmco4DknM_1346",
+      "timestamp_url": "https://www.youtube.com/watch?v=NVNmco4DknM&t=1346s",
+      "label": "0:22:26-0:22:53"
+    }
+  ],
+  "notes": "visual_analysis is false: moments are found from chat, audio and speech; frames are checked at render time."
+}
